@@ -1,0 +1,173 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contacto Asesor Mazda</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    body {
+      margin: 0;
+      padding: 0;
+      background: #f4f4f6;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+    .card {
+      background: #ffffff;
+      max-width: 420px;
+      width: 100%;
+      border-radius: 18px;
+      padding: 24px 20px 20px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+    }
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 18px;
+      gap: 12px;
+    }
+    .header-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .logo-circle {
+      width: 52px;
+      height: 52px;
+      border-radius: 999px;
+      background: #000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .logo-circle img {
+      width: 90%;
+      height: auto;
+      display: block;
+    }
+    .title-block {
+      display: flex;
+      flex-direction: column;
+    }
+    .title-block h1 {
+      margin: 0;
+      font-size: 1.15rem;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+    }
+    .title-block span {
+      font-size: 0.8rem;
+      color: #777;
+    }
+    .tag {
+      font-size: 0.7rem;
+      padding: 4px 8px;
+      border-radius: 999px;
+      border: 1px solid #ddd;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #555;
+    }
+    .section {
+      margin-top: 10px;
+      padding-top: 10px;
+      border-top: 1px solid #eee;
+    }
+    .section-title {
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #999;
+      margin-bottom: 10px;
+    }
+    .field {
+      display: flex;
+      flex-direction: column;
+      margin-bottom: 8px;
+    }
+    .field-label {
+      font-size: 0.78rem;
+      color: #777;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-bottom: 1px;
+    }
+    .field-value {
+      font-size: 0.98rem;
+      font-weight: 500;
+      color: #111;
+      padding: 4px 0;
+      border-bottom: 1px dashed #e0e0e0;
+    }
+    .footer-note {
+      margin-top: 12px;
+      font-size: 0.75rem;
+      color: #999;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <header class="header">
+      <div class="header-left">
+        <div class="logo-circle">
+          <!-- Logo Mazda (requiere conexión a internet para verse) -->
+          <img src="https://upload.wikimedia.org/wikipedia/commons/0/0c/Mazda_logo_with_emblem.svg" alt="Mazda" />
+        </div>
+        <div class="title-block">
+          <h1>Mazda Monclova</h1>
+          <span>Contacto de asesor</span>
+        </div>
+      </div>
+      <div class="tag">NFC</div>
+    </header>
+
+    <section class="section">
+      <div class="section-title">Datos del asesor</div>
+
+      <div class="field">
+        <span class="field-label">Nombre del asesor</span>
+        <div class="field-value">______________________________</div>
+      </div>
+
+      <div class="field">
+        <span class="field-label">Número de asesor</span>
+        <div class="field-value">______________________________</div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-title">Contacto rápido</div>
+
+      <div class="field">
+        <span class="field-label">Número de servicio</span>
+        <div class="field-value">______________________________</div>
+      </div>
+
+      <div class="field">
+        <span class="field-label">Número de ventas</span>
+        <div class="field-value">______________________________</div>
+      </div>
+
+      <div class="field">
+        <span class="field-label">Número de seguros</span>
+        <div class="field-value">______________________________</div>
+      </div>
+    </section>
+
+    <div class="footer-note">
+      Escaneado desde etiqueta NFC · Página de prueba
+    </div>
+  </div>
+</body>
+</html>
